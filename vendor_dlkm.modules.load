@@ -44,6 +44,7 @@ snd-soc-cs35l45-i2c.ko
 aoc_unit_test_dev.ko
 goog_touch_interface.ko
 syna_touch.ko
+focal_touch.ko
 fps_touch_handler.ko
 nitrous.ko
 bigwave.ko
